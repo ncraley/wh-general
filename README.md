@@ -25,5 +25,9 @@ npm run build   # production build in dist/
 - `src/components/` - matrix, explorer, detail panel, list loader
 - `src/sample.js` - small sample rosters for trying the app
 
+## Deployment
+Pushes to `main` build and deploy to GitHub Pages via `.github/workflows/deploy.yml`. One-time setup: in the repo go to **Settings > Pages** and set **Source** to **GitHub Actions**. The site is then served at `https://<user>.github.io/<repo>/`.
+
 ## Notes
 NewRecruit exports store weapon counts as totals on each selection, so counts are not multiplied by parent models.
+
